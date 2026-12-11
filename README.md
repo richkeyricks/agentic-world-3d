@@ -500,3 +500,17 @@ Found a vulnerability? See [SECURITY.md](SECURITY.md) — please report it priva
 ---
 
 © Richkeyrick — <https://www.richkeyrick.com>
+
+
+---
+
+[![Star this repo](https://raw.githubusercontent.com/richkeyricks/adsense-adsterra-publisher-skill/main/assets/star-this-repo.webp)](https://github.com/richkeyricks/agentic-world-3d)
+
+## Built over a very long time. One star keeps it alive.
+
+This work took a very long time: research, building, testing, breaking, and rebuilding, done carefully so you can stand on it today. If it helped you, inspired you, or saved you hours, **please be generous: follow RichKeyRick and give this repository a star**. One click tells the next person this is worth trusting, and tells us the long hours were worth it and to keep building.
+
+[![STAR THIS REPO](https://img.shields.io/badge/STAR_THIS_REPO-FFD700?style=for-the-badge&logo=github&logoColor=black)](https://github.com/richkeyricks/agentic-world-3d)
+[![FOLLOW RichKeyRick](https://img.shields.io/badge/FOLLOW_RichKeyRick-00C2FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/richkeyricks)
+
+Source and attribution: original work by **T. Ricky Husny (RichKeyRick)**, https://richkeyrick.com. If you reuse this work, keep the attribution and link back to this repository.
